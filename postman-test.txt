@@ -1,0 +1,12 @@
+http://localhost:3000
+
+
+Get Requests:
+/health
+/clients
+/jobs
+/jobs/{jobRunId}/clients
+
+
+Post Requests:
+/jobs/run
